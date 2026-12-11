@@ -42,7 +42,7 @@ def main():
             print(f"  {name}: naydeno {len(items)} za {time.time()-t0:.1f}s")
         except Exception as e: print(f"  {name} propusk: {e}")
     new=[v for k,v in now.items() if k not in old]
-    price_drop=[(old[k],v) for k,v in now.items() if k in old and v.get("price") and old[k].get("price") and v["price"]<old[k]["price"]]
+    price_drop=[(old[k],v) for k,v in now.items() if k in old and isinstance(v.get("price"), int) and isinstance(old[k].get("price"), int) and v["price"]<old[k]["price"]]
     # bootstrap: first run old empty -> just save, don't spam 3793
     if not old and new:
         print(f"bootstrap {len(new)} - skip telegram, just save")
