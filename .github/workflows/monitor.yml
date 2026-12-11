@@ -28,7 +28,7 @@ jobs:
             git fetch origin main 2>/dev/null
             git reset --hard origin/main 2>/dev/null
             cp /tmp/state.new state.json
-            git diff --quiet -- state.json && exit 0
+            git status --porcelain -- state.json | grep -q . || exit 0
             git config user.name "kitiya-bot"
             git config user.email "kitiya-bot@github"
             git add state.json
