@@ -331,7 +331,7 @@ def fetch_jh_info():
             "prefiltered": True,
             "tag": tag_map.get(status, ""),
         })
-    return items[:50]
+    return items
 
 
 # ------------------------------------------------- Area Island / Pro Shop Tomo
@@ -624,7 +624,18 @@ def fetch_wild1(page_row=500, max_pages=12):
 
 
 # ---------------------------------------------------------------- общий вход
-SOURCES = [("Kitiya", fetch_kitiya),]
+SOURCES = [
+    ("t-Route", fetch_troute),
+    ("Ority", fetch_ority),
+    ("Velvet Arts", fetch_velvet),
+    ("Zarky", fetch_zarky),
+    ("Wild-1", fetch_wild1),
+    ("JH", fetch_jh),
+    ("JH Info", fetch_jh_info),
+    ("Area Island", fetch_area_island),
+    ("Pro Shop Tomo", fetch_tomo),
+    ("Kitiya", fetch_kitiya),
+]
 
 
 if __name__ == "__main__":
