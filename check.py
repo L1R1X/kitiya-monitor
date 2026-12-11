@@ -3,6 +3,9 @@ import os, json, time, urllib.request, urllib.parse
 from datetime import datetime
 from zoneinfo import ZoneInfo
 import sites
+try:
+    import filters
+except: filters=None
 MSK=ZoneInfo("Europe/Moscow")
 TELEGRAM_BOT_TOKEN=os.environ.get("TELEGRAM_BOT_TOKEN","").strip()
 TELEGRAM_CHAT_ID=os.environ.get("TELEGRAM_CHAT_ID","").strip()
@@ -38,7 +41,10 @@ def main():
         t0=time.time()
         try:
             items=fn()
-            for it in items: now[it["uid"]]=it
+            for it in items:
+                if filters and hasattr(filters, 'is_wanted') and not filters.is_wanted(it):
+                    continue
+                now[it["uid"]]=it
             print(f"  {name}: naydeno {len(items)} za {time.time()-t0:.1f}s")
         except Exception as e: print(f"  {name} propusk: {e}")
     new=[v for k,v in now.items() if k not in old]
