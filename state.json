@@ -170,16 +170,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "ki187891682": {
-      "uid": "ki187891682",
-      "name": "ロデオクラフト RCディープクラピーLCMAX F 【1091カラー】",
-      "price": 1705,
-      "link": "https://www.kitiya.jp/?pid=187891682",
-      "shop": "Kitiya",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "ki187115464": {
       "uid": "ki187115464",
       "name": "ロデオクラフト スプーン各種【2025 1091カラー】",
@@ -345,6 +335,16 @@
       "name": "ディスプラウト イーグルプレーヤー50スリムGJ 【1091カラー】",
       "price": null,
       "link": "https://www.kitiya.jp/?pid=188504389",
+      "shop": "Kitiya",
+      "extra": "распродано",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "ki187891682": {
+      "uid": "ki187891682",
+      "name": "ロデオクラフト RCディープクラピーLCMAX F 【1091カラー】",
+      "price": null,
+      "link": "https://www.kitiya.jp/?pid=187891682",
       "shop": "Kitiya",
       "extra": "распродано",
       "prefiltered": true,
@@ -2291,5 +2291,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-13T07:16:09.702423+03:00"
+  "last_check": "2026-12-13T07:21:00.918158+03:00"
 }
