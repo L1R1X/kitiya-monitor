@@ -1,20 +1,20 @@
 {
   "items": {
+    "ki195094958": {
+      "uid": "ki195094958",
+      "name": "【ご予約商品：12月中旬予定】ロデオクラフト プラグ限定ハッピーボックス",
+      "price": 10000,
+      "link": "https://www.kitiya.jp/?pid=195094958",
+      "shop": "Kitiya",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "ki177363571": {
       "uid": "ki177363571",
       "name": "TIMONカーボンリリーサー/エクステンショングリップ",
       "price": 3795,
       "link": "https://www.kitiya.jp/?pid=177363571",
-      "shop": "Kitiya",
-      "extra": "",
-      "prefiltered": true,
-      "tag": "⭐ рекомендует магазин"
-    },
-    "ki195074146": {
-      "uid": "ki195074146",
-      "name": "フォレスト スプーン【2026秋 有頂天カラー】",
-      "price": 671,
-      "link": "https://www.kitiya.jp/?pid=195074146",
       "shop": "Kitiya",
       "extra": "",
       "prefiltered": true,
@@ -2281,5 +2281,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-13T06:05:54.935225+03:00"
+  "last_check": "2026-12-13T06:11:07.471559+03:00"
 }
