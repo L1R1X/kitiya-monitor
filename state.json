@@ -230,16 +230,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "ki183656286": {
-      "uid": "ki183656286",
-      "name": "ロデオクラフト スプーン各種【2024 1091カラー】",
-      "price": 583,
-      "link": "https://www.kitiya.jp/?pid=183656286",
-      "shop": "Kitiya",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "ki183450386": {
       "uid": "ki183450386",
       "name": "ロデオクラフト プラグ各種 【1091カラー】",
@@ -345,6 +335,16 @@
       "name": "ロデオクラフト RCワウ37HF 【1091カラー】",
       "price": null,
       "link": "https://www.kitiya.jp/?pid=187883988",
+      "shop": "Kitiya",
+      "extra": "распродано",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "ki183656286": {
+      "uid": "ki183656286",
+      "name": "ロデオクラフト スプーン各種【2024 1091カラー】",
+      "price": null,
+      "link": "https://www.kitiya.jp/?pid=183656286",
       "shop": "Kitiya",
       "extra": "распродано",
       "prefiltered": true,
@@ -2281,5 +2281,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-14T13:06:00.786040+03:00"
+  "last_check": "2026-12-14T13:11:10.064255+03:00"
 }
