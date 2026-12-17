@@ -1,14 +1,24 @@
 {
   "items": {
-    "ki195094958": {
-      "uid": "ki195094958",
-      "name": "【ご予約商品：12月中旬予定】ロデオクラフト プラグ限定ハッピーボックス",
-      "price": 10000,
-      "link": "https://www.kitiya.jp/?pid=195094958",
+    "ki195276266": {
+      "uid": "ki195276266",
+      "name": "フルクリップ マルチマウントフリップ【数量限定カラー KTR】",
+      "price": 8690,
+      "link": "https://www.kitiya.jp/?pid=195276266",
       "shop": "Kitiya",
       "extra": "",
       "prefiltered": true,
       "tag": ""
+    },
+    "ki195236593": {
+      "uid": "ki195236593",
+      "name": "ノリーズ レイダウンミノー ジャストワカサギ",
+      "price": 1320,
+      "link": "https://www.kitiya.jp/?pid=195236593",
+      "shop": "Kitiya",
+      "extra": "",
+      "prefiltered": true,
+      "tag": "⭐ рекомендует магазин"
     },
     "ki194931120": {
       "uid": "ki194931120",
@@ -2261,5 +2271,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-15T07:35:58.271065+03:00"
+  "last_check": "2026-12-17T08:21:00.729864+03:00"
 }
