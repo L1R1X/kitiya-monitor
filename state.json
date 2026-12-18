@@ -10,6 +10,16 @@
       "prefiltered": true,
       "tag": "⭐ рекомендует магазин"
     },
+    "ki195291958": {
+      "uid": "ki195291958",
+      "name": "ハンクル クランク33TR ライト（CRANK 33 TR Light）",
+      "price": 1535,
+      "link": "https://www.kitiya.jp/?pid=195291958",
+      "shop": "Kitiya",
+      "extra": "",
+      "prefiltered": true,
+      "tag": "⭐ рекомендует магазин"
+    },
     "ki195276266": {
       "uid": "ki195276266",
       "name": "フルクリップ マルチマウントフリップ【数量限定カラー KRT】",
@@ -25,6 +35,16 @@
       "name": "ノリーズ レイダウンミノー ジャストワカサギ",
       "price": 1320,
       "link": "https://www.kitiya.jp/?pid=195236593",
+      "shop": "Kitiya",
+      "extra": "",
+      "prefiltered": true,
+      "tag": "⭐ рекомендует магазин"
+    },
+    "ki195292286": {
+      "uid": "ki195292286",
+      "name": "ハンクル ザッガー65SP／ハンクルシャッド55SF CFスーパーワカサギ（たばこ銀紙風プレート）",
+      "price": 1705,
+      "link": "https://www.kitiya.jp/?pid=195292286",
       "shop": "Kitiya",
       "extra": "",
       "prefiltered": true,
@@ -2281,5 +2301,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-18T07:21:04.418991+03:00"
+  "last_check": "2026-12-18T07:26:06.035332+03:00"
 }
