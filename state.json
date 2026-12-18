@@ -20,6 +20,26 @@
       "prefiltered": true,
       "tag": "⭐ рекомендует магазин"
     },
+    "ki195294623": {
+      "uid": "ki195294623",
+      "name": "ロデオクラフト ノア各種 2026【1091カラー】",
+      "price": 574,
+      "link": "https://www.kitiya.jp/?pid=195294623",
+      "shop": "Kitiya",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "ki195295200": {
+      "uid": "ki195295200",
+      "name": "フルクリップ マルチマウントフリップ【1091カラー XMCB】",
+      "price": 8690,
+      "link": "https://www.kitiya.jp/?pid=195295200",
+      "shop": "Kitiya",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "ki195276266": {
       "uid": "ki195276266",
       "name": "フルクリップ マルチマウントフリップ【数量限定カラー KRT】",
@@ -1075,16 +1095,6 @@
       "name": "【吉やオリジナルカラー】ノア オレンジスター",
       "price": null,
       "link": "https://www.kitiya.jp/?pid=31187801",
-      "shop": "Kitiya",
-      "extra": "распродано",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "ki25073318": {
-      "uid": "ki25073318",
-      "name": "セニョールトルネード【スリム】",
-      "price": null,
-      "link": "https://www.kitiya.jp/?pid=25073318",
       "shop": "Kitiya",
       "extra": "распродано",
       "prefiltered": true,
@@ -2210,16 +2220,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "ki177301597": {
-      "uid": "ki177301597",
-      "name": "【吉やオリカラ：TBグロー】ディスプラウト DSベビーバイブ G2",
-      "price": null,
-      "link": "https://www.kitiya.jp/?pid=177301597",
-      "shop": "Kitiya",
-      "extra": "распродано",
-      "prefiltered": true,
-      "tag": ""
-    },
     "ki179304197": {
       "uid": "ki179304197",
       "name": "HERO'S スイッチバックスプーン 岩下の新生姜カラー",
@@ -2301,5 +2301,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-18T08:56:03.301510+03:00"
+  "last_check": "2026-12-18T09:01:37.640050+03:00"
 }
