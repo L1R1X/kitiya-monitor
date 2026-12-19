@@ -40,21 +40,21 @@
       "prefiltered": true,
       "tag": ""
     },
-    "ki195236593": {
-      "uid": "ki195236593",
-      "name": "ノリーズ レイダウンミノー ジャストワカサギ",
-      "price": 1320,
-      "link": "https://www.kitiya.jp/?pid=195236593",
-      "shop": "Kitiya",
-      "extra": "",
-      "prefiltered": true,
-      "tag": "⭐ рекомендует магазин"
-    },
     "ki195292286": {
       "uid": "ki195292286",
       "name": "ハンクル ザッガー65SP／ハンクルシャッド55SF CFスーパーワカサギ（たばこ銀紙風プレート）",
       "price": 1705,
       "link": "https://www.kitiya.jp/?pid=195292286",
+      "shop": "Kitiya",
+      "extra": "",
+      "prefiltered": true,
+      "tag": "⭐ рекомендует магазин"
+    },
+    "ki195236593": {
+      "uid": "ki195236593",
+      "name": "ノリーズ レイダウンミノー ジャストワカサギ",
+      "price": 1320,
+      "link": "https://www.kitiya.jp/?pid=195236593",
       "shop": "Kitiya",
       "extra": "",
       "prefiltered": true,
@@ -2281,5 +2281,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-19T08:41:11.514987+03:00"
+  "last_check": "2026-12-19T08:46:14.289093+03:00"
 }
