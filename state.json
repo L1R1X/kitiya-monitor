@@ -1300,26 +1300,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "ki183687319": {
-      "uid": "ki183687319",
-      "name": "【吉やオリカラ：グリーンスター3】ヴァルケイン スプーン",
-      "price": 583,
-      "link": "https://www.kitiya.jp/?pid=183687319",
-      "shop": "Kitiya",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "ki180365815": {
-      "uid": "ki180365815",
-      "name": "【吉やオリカラ：オレンジスター2】ヴァルケイン スプーン",
-      "price": 583,
-      "link": "https://www.kitiya.jp/?pid=180365815",
-      "shop": "Kitiya",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "ki169824062": {
       "uid": "ki169824062",
       "name": "【吉やオリカラ：ダブルエッジ】ヴァルケイン スプーン",
@@ -1940,6 +1920,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "ki183687319": {
+      "uid": "ki183687319",
+      "name": "【吉やオリカラ：グリーンスター3】ヴァルケイン スプーン",
+      "price": null,
+      "link": "https://www.kitiya.jp/?pid=183687319",
+      "shop": "Kitiya",
+      "extra": "распродано",
+      "prefiltered": true,
+      "tag": ""
+    },
     "ki183407291": {
       "uid": "ki183407291",
       "name": "【吉やオリカラ アンノウン】ラッキークラフト ディープクラピーLC MAX SS",
@@ -2035,6 +2025,16 @@
       "name": "【吉やオリカラ アンノウン】ラッキークラフト ワウ40SF BELL+",
       "price": null,
       "link": "https://www.kitiya.jp/?pid=180753557",
+      "shop": "Kitiya",
+      "extra": "распродано",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "ki180365815": {
+      "uid": "ki180365815",
+      "name": "【吉やオリカラ：オレンジスター2】ヴァルケイン スプーン",
+      "price": null,
+      "link": "https://www.kitiya.jp/?pid=180365815",
       "shop": "Kitiya",
       "extra": "распродано",
       "prefiltered": true,
@@ -2281,5 +2281,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-19T07:46:09.999898+03:00"
+  "last_check": "2026-12-19T07:51:12.177226+03:00"
 }
