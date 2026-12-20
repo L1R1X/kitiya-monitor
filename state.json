@@ -1150,16 +1150,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "ki190768649": {
-      "uid": "ki190768649",
-      "name": "◆【吉やオリカラ：アンノウン】タックルハウス ミニシケイダーシンキング",
-      "price": 1540,
-      "link": "https://www.kitiya.jp/?pid=190768649",
-      "shop": "Kitiya",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "ki190768615": {
       "uid": "ki190768615",
       "name": "◆【吉やオリカラ：オルソー】タックルハウス ミニシケイダーシンキング",
@@ -1415,6 +1405,16 @@
       "name": "◆【吉やオリカラ：安燈】タックルハウス ミニシケイダーシンキング",
       "price": null,
       "link": "https://www.kitiya.jp/?pid=190768659",
+      "shop": "Kitiya",
+      "extra": "распродано",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "ki190768649": {
+      "uid": "ki190768649",
+      "name": "◆【吉やオリカラ：アンノウン】タックルハウス ミニシケイダーシンキング",
+      "price": null,
+      "link": "https://www.kitiya.jp/?pid=190768649",
       "shop": "Kitiya",
       "extra": "распродано",
       "prefiltered": true,
@@ -2281,5 +2281,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-20T12:21:04.952111+03:00"
+  "last_check": "2026-12-20T12:26:04.103650+03:00"
 }
