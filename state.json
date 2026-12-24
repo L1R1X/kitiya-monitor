@@ -1,20 +1,20 @@
 {
   "items": {
-    "ki170902317": {
-      "uid": "ki170902317",
-      "name": "特価品ティモン パニクラDR-HF",
-      "price": 600,
-      "link": "https://www.kitiya.jp/?pid=170902317",
-      "shop": "Kitiya",
-      "extra": "",
-      "prefiltered": true,
-      "tag": "⭐ рекомендует магазин"
-    },
     "ki195173437": {
       "uid": "ki195173437",
       "name": "ディープパラドックス タイソン（TYSON）1.6g【全15色セット】",
       "price": 9900,
       "link": "https://www.kitiya.jp/?pid=195173437",
+      "shop": "Kitiya",
+      "extra": "",
+      "prefiltered": true,
+      "tag": "⭐ рекомендует магазин"
+    },
+    "ki170902317": {
+      "uid": "ki170902317",
+      "name": "特価品ティモン パニクラDR-HF",
+      "price": 600,
+      "link": "https://www.kitiya.jp/?pid=170902317",
       "shop": "Kitiya",
       "extra": "",
       "prefiltered": true,
@@ -2281,5 +2281,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-24T07:51:14.116001+03:00"
+  "last_check": "2026-12-24T07:56:11.699262+03:00"
 }
