@@ -40,16 +40,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "ki195295200": {
-      "uid": "ki195295200",
-      "name": "フルクリップ マルチマウントフリップ【1091カラー XMCB】",
-      "price": 8690,
-      "link": "https://www.kitiya.jp/?pid=195295200",
-      "shop": "Kitiya",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "ki195292286": {
       "uid": "ki195292286",
       "name": "ハンクル ザッガー65SP／ハンクルシャッド55SF CFスーパーワカサギ（たばこ銀紙風プレート）",
@@ -69,6 +59,16 @@
       "extra": "",
       "prefiltered": true,
       "tag": "⭐ рекомендует магазин"
+    },
+    "ki195295200": {
+      "uid": "ki195295200",
+      "name": "フルクリップ マルチマウントフリップ【1091カラー XMCB】",
+      "price": 8690,
+      "link": "https://www.kitiya.jp/?pid=195295200",
+      "shop": "Kitiya",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
     },
     "ki194931120": {
       "uid": "ki194931120",
@@ -2271,5 +2271,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-25T14:36:08.234542+03:00"
+  "last_check": "2026-12-25T14:41:13.593568+03:00"
 }
