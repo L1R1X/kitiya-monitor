@@ -1200,16 +1200,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "ki190651959": {
-      "uid": "ki190651959",
-      "name": "【吉やオリカラ：安燈】ディスプラウト DSディープクラピー G2",
-      "price": 1595,
-      "link": "https://www.kitiya.jp/?pid=190651959",
-      "shop": "Kitiya",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "ki189527484": {
       "uid": "ki189527484",
       "name": "【吉やオリカラ：サメミソRG】ディスプラウト DSディープクラピー G2",
@@ -1445,6 +1435,16 @@
       "name": "★【吉やオリカラ：安燈】タックルハウス マイクロシケイダーシンキング",
       "price": null,
       "link": "https://www.kitiya.jp/?pid=190732758",
+      "shop": "Kitiya",
+      "extra": "распродано",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "ki190651959": {
+      "uid": "ki190651959",
+      "name": "【吉やオリカラ：安燈】ディスプラウト DSディープクラピー G2",
+      "price": null,
+      "link": "https://www.kitiya.jp/?pid=190651959",
       "shop": "Kitiya",
       "extra": "распродано",
       "prefiltered": true,
@@ -2271,5 +2271,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-26T10:51:16.377994+03:00"
+  "last_check": "2026-12-26T10:56:02.097023+03:00"
 }
