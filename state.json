@@ -30,16 +30,6 @@
       "prefiltered": true,
       "tag": "⭐ рекомендует магазин"
     },
-    "ki195294623": {
-      "uid": "ki195294623",
-      "name": "ロデオクラフト ノア各種 2026【1091カラー】",
-      "price": 574,
-      "link": "https://www.kitiya.jp/?pid=195294623",
-      "shop": "Kitiya",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "ki195292286": {
       "uid": "ki195292286",
       "name": "ハンクル ザッガー65SP／ハンクルシャッド55SF CFスーパーワカサギ（たばこ銀紙風プレート）",
@@ -65,6 +55,16 @@
       "name": "フルクリップ マルチマウントフリップ【1091カラー XMCB】",
       "price": 8690,
       "link": "https://www.kitiya.jp/?pid=195295200",
+      "shop": "Kitiya",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "ki195294623": {
+      "uid": "ki195294623",
+      "name": "ロデオクラフト ノア各種 2026【1091カラー】",
+      "price": 574,
+      "link": "https://www.kitiya.jp/?pid=195294623",
       "shop": "Kitiya",
       "extra": "",
       "prefiltered": true,
@@ -2271,5 +2271,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-26T09:05:54.679243+03:00"
+  "last_check": "2026-12-26T09:11:08.364941+03:00"
 }
