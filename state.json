@@ -2170,26 +2170,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "ki177975026": {
-      "uid": "ki177975026",
-      "name": "【吉やオリカラ：グリーンスター2】フォレストスプーン各種",
-      "price": null,
-      "link": "https://www.kitiya.jp/?pid=177975026",
-      "shop": "Kitiya",
-      "extra": "распродано",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "ki177975023": {
-      "uid": "ki177975023",
-      "name": "【吉やオリカラ：ダブルエッジ】フォレストスプーン各種",
-      "price": null,
-      "link": "https://www.kitiya.jp/?pid=177975023",
-      "shop": "Kitiya",
-      "extra": "распродано",
-      "prefiltered": true,
-      "tag": ""
-    },
     "ki179304197": {
       "uid": "ki179304197",
       "name": "HERO'S スイッチバックスプーン 岩下の新生姜カラー",
@@ -2271,5 +2251,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-27T07:16:22.646989+03:00"
+  "last_check": "2026-12-27T07:21:24.654870+03:00"
 }
