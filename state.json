@@ -20,16 +20,6 @@
       "prefiltered": true,
       "tag": "⭐ рекомендует магазин"
     },
-    "ki195295200": {
-      "uid": "ki195295200",
-      "name": "フルクリップ マルチマウントフリップ【1091カラー XMCB】",
-      "price": 8690,
-      "link": "https://www.kitiya.jp/?pid=195295200",
-      "shop": "Kitiya",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "ki195294623": {
       "uid": "ki195294623",
       "name": "ロデオクラフト ノア各種 2026【1091カラー】",
@@ -307,6 +297,16 @@
       "link": "https://www.kitiya.jp/?pid=172659041",
       "shop": "Kitiya",
       "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "ki195295200": {
+      "uid": "ki195295200",
+      "name": "フルクリップ マルチマウントフリップ【1091カラー XMCB】",
+      "price": null,
+      "link": "https://www.kitiya.jp/?pid=195295200",
+      "shop": "Kitiya",
+      "extra": "распродано",
       "prefiltered": true,
       "tag": ""
     },
@@ -2251,5 +2251,5 @@
       "tag": ""
     }
   },
-  "last_check": "2027-01-02T13:56:00.803470+03:00"
+  "last_check": "2027-01-02T14:01:40.676722+03:00"
 }
